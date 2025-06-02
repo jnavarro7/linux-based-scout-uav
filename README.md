@@ -67,7 +67,7 @@ Started work on board by trying board shapes and importing the DXF files. Alread
 
 ## EDA
 
-Hardware being designed in KiCad 8.0
+Hardware being designed in KiCad 9.0
 
 # License
 
